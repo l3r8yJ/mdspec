@@ -136,7 +136,7 @@ jobs:
       - name: Install just and coverage tool
         uses: taiki-e/install-action@f7e5d7c961414b23f5b25b2da9294395d08513ad # v2.87.26
         with:
-          tool: just@1.58.0,cargo-llvm-cov@0.9.1
+          tool: just@1.58.0,cargo-llvm-cov@0.9.4
       - name: Run tests once with coverage instrumentation
         run: just test-coverage
       - name: Enforce 90 percent line coverage
